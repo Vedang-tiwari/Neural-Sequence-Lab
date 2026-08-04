@@ -55,3 +55,6 @@ data/
 
 # Virtual environment
 .venv/
+
+#data/household_power_consumption.csv
+household_power_consumption.csv
