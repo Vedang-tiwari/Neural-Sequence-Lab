@@ -6,20 +6,54 @@ Neural Sequence Lab is a starter workspace for experimenting with sequence model
 
 ```text
 Neural-Sequence-Lab/
+│
+├── .venv/
+│
 ├── data/
+│   ├── raw/
+│   │    household_power_consumption.txt
+│   │
+│   └── processed/
+│        household_power_consumption.csv
+│
 ├── notebook/
-│   └── EDA.ipynb
+│      EDA.ipynb
+│
 ├── src/
-│   ├── preprocess.py
-│   ├── train_rnn.py
-│   ├── train_lstm.py
-│   ├── train_gru.py
-│   ├── evaluate.py
-│   └── predict.py
+│      preprocess.py
+│      sequence.py          ← Add
+│      model.py             ← Add
+│      train_rnn.py
+│      train_lstm.py
+│      train_gru.py
+│      evaluate.py
+│      predict.py
+│
 ├── models/
+│      rnn_model.keras
+│      lstm_model.keras
+│      gru_model.keras
+│
+│      rnn_feature_scaler.pkl
+│      rnn_target_scaler.pkl
+│
+│      lstm_feature_scaler.pkl
+│      lstm_target_scaler.pkl
+│
+│      gru_feature_scaler.pkl
+│      gru_target_scaler.pkl
+│
+├── results/
+│      model_comparison.csv
+│      predictions.png
+│      rmse_comparison.png
+│
 ├── images/
+│
 ├── app.py
+│
 ├── requirements.txt
+│
 └── README.md
 ```
 
